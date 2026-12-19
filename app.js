@@ -89,8 +89,33 @@
      2. 渲染个人轻量标签与专注方向
      ============================================================ */
   $("#profileStats").innerHTML = (cfg.stats || [])
-    .map((s) => `<div class="stat"><span class="stat-num">${s.num}</span><span class="stat-label">${s.label}</span></div>`)
+    .map((s) => `<div class="stat"><span class="stat-num" data-count="${s.num}">${s.num}</span><span class="stat-label">${s.label}</span></div>`)
     .join("");
+
+  // 数字滚动计数（进入视口时播放一次；带字母的如 V16 只对数字部分计数）
+  function countUp(el) {
+    const raw = el.dataset.count;
+    const m = raw.match(/^(\D*)(\d+)(\D*)$/);
+    if (!m || reduceMotion) return;
+    const [, pre, num, post] = m;
+    const target = Number(num);
+    const t0 = performance.now();
+    const step = (now) => {
+      const k = Math.min(1, (now - t0) / 1200);
+      const eased = 1 - Math.pow(1 - k, 3);
+      el.textContent = `${pre}${Math.round(target * eased)}${post}`;
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  if ("IntersectionObserver" in window) {
+    const statObs = new IntersectionObserver((entries, obs) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) { countUp(en.target); obs.unobserve(en.target); }
+      });
+    }, { threshold: 0.6 });
+    $$(".stat-num").forEach((el) => statObs.observe(el));
+  }
 
   $("#profileFocus").innerHTML = cfg.profileFocus
     .map((f) => `
@@ -183,6 +208,7 @@
     const cur = cfg.heroSlides[heroIdx];
     if (cur.actionType === "ppt") openPptLightbox(cur.actionId);
     if (cur.actionType === "video") openVideoLightbox(cur.actionId);
+    if (cur.actionType === "reel") openReelLightbox(cur.actionId);
   }
   heroStage.addEventListener("click", openCurrentHero);
   $("#heroOpenBtn").addEventListener("click", openCurrentHero);

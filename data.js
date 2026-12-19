@@ -1,5 +1,5 @@
 /**
- * 黄欣铭个人网站 v5 — 高阶视觉作品集与轻量个人名片配置
+ * 黄欣铭个人网站 v7 — 工科科普 · 机电教学 · 定制 PPT
  * 微信二维码：assets/wechat-qr.jpg（已启用）；如需更换，直接覆盖该图片即可。
  */
 
@@ -7,15 +7,15 @@ window.SITE_CONFIG = {
   contact: {
     wechatQr: "assets/wechat-qr.jpg",
     wechatId: "",     // 可选：填入公开微信号后，联系卡会出现「一键复制微信号」按钮
-    wechatNote: "添加时请备注来意，如：PPT 定制 / 视频合作",
+    wechatNote: "添加时请备注来意，如：科普合作 / PPT 定制",
     githubUrl: "https://github.com/hxm583631682-ui/nocturne-doc-guardian"
   },
 
   // 名片数据条（用数字代替头衔）
   stats: [
-    { num: "59", label: "个 PPT 项目" },
+    { num: "3", label: "平台更新科普" },
     { num: "48+", label: "期成语动画" },
-    { num: "4", label: "门专业课" },
+    { num: "5", label: "门专业课" },
     { num: "V16", label: "自研点名助手" }
   ],
 
@@ -28,55 +28,19 @@ window.SITE_CONFIG = {
   ],
 
   profileFocus: [
-    { label: "PPT 全案", value: "工业智造 · 新国风 · 电影感汇报" },
-    { label: "动态影像", value: "硬核科普 · 自动化视觉分镜" },
-    { label: "教学与工具", value: "机电实训 · 点名助手 · 开源规则" }
+    { label: "科普创作", value: "公众号 · 视频号 · 抖音" },
+    { label: "工科教学", value: "机电实训 · SolidWorks · 点名助手" },
+    { label: "PPT 定制", value: "工业 · 医疗 · 竞赛 · 电影感汇报" }
   ],
 
   // 首屏电影感自动转场舞台（5 张最具高级感的代表作）
   heroSlides: [
-    {
-      src: "assets/ppt/ppt-ind-01.webp",
-      tag: "暗夜光铸黑金 · 工业宣传",
-      title: "以精立业 · 精密制造与自动化全案",
-      actionType: "ppt",
-      actionId: "ppt-ind"
-    },
-    {
-      src: "assets/ppt/ppt-eco-02.webp",
-      tag: "3D 剖面沙盘 · 生态环保",
-      title: "绿脉焕新 · 多阶人工湿地 3D 沙盘与数据全案",
-      actionType: "ppt",
-      actionId: "ppt-eco"
-    },
-    {
-      src: "assets/ppt/ppt-epic-01.webp",
-      tag: "电影级暗金 · 古今镜鉴",
-      title: "关中策 · 大型标杆工程三联视觉目录",
-      actionType: "ppt",
-      actionId: "ppt-epic"
-    },
-    {
-      src: "assets/ppt/ppt-edu-01.webp",
-      tag: "新中式纵轴 · 讲课比赛",
-      title: "祖国的首都北京 · 地理讲课比赛标杆课件",
-      actionType: "ppt",
-      actionId: "ppt-edu"
-    },
-    {
-      src: "assets/ppt/ppt-celadon-01.webp",
-      tag: "青瓷高定 · 翡翠织锦",
-      title: "重大疾病诊治中心 · 翡翠织锦烫金银杏全案",
-      actionType: "ppt",
-      actionId: "ppt-celadon"
-    },
-    {
-      src: "assets/video/vid-sci-breaker.webp",
-      tag: "硬核科普 · 在线成片",
-      title: "空气开关为何有时秒跳，有时等一会儿？",
-      actionType: "video",
-      actionId: "vid-breaker"
-    }
+    { src: "assets/video/vid-sci-breaker.webp", tag: "电工原理 · 科普动画", title: "空气开关为何有时秒跳，有时等一会儿？", actionType: "video", actionId: "vid-breaker" },
+    { src: "assets/video/vid-sci-can.webp", tag: "机械结构 · 科普动画", title: "易拉罐拉环往上抬，盖片怎么往里折？", actionType: "video", actionId: "vid-can" },
+    { src: "assets/video/vid-idiom-haishishenlou.webp", tag: "成语故事 · 48+ 期", title: "海市蜃楼 · 眼见不一定为实", actionType: "reel", actionId: "reel-haishi" },
+    { src: "assets/video/vid-sci-lighter.webp", tag: "压电物理 · 科普动画", title: "打火机没电池，按一下怎么有电火花？", actionType: "video", actionId: "vid-lighter" },
+    { src: "assets/ppt/ppt-ind-01.webp", tag: "定制 PPT · 工业宣传", title: "以精立业 · 精密制造与自动化全案", actionType: "ppt", actionId: "ppt-ind" },
+    { src: "assets/ppt/ppt-epic-01.webp", tag: "定制 PPT · 暗金电影感", title: "关中策 · 大型标杆工程三联视觉目录", actionType: "ppt", actionId: "ppt-epic" }
   ],
 
   // PPT 同页分层拉幕对比：生图与组件层 vs 原生文字成品
@@ -89,7 +53,7 @@ window.SITE_CONFIG = {
     rightSrc: "assets/ppt/ppt-layers-final.webp"
   },
 
-  // 6 组高阶 PPT 全案（16:9 全幅出图 · 悬停自动转场内页 · 客户信息均已脱敏）
+  // 4 组定制 PPT 精选（16:9 全幅出图 · 悬停自动转场内页 · 客户信息均已脱敏）
   pptCases: [
     {
       id: "ppt-ind",
@@ -111,42 +75,41 @@ window.SITE_CONFIG = {
       ]
     },
     {
-      id: "ppt-edu",
+      id: "ppt-epic",
       index: "02",
-      category: "新中式纵轴 × 讲课比赛",
-      title: "祖国的首都北京 · 地理讲课比赛标杆课件",
-      cover: "assets/ppt/ppt-edu-01.webp",
-      hoverSrc: "assets/ppt/ppt-edu-02.webp",
-      pages: "15 页·精选 4",
+      category: "暗金电影感 × 古今镜鉴",
+      title: "关中策 · 大型标杆工程暗金史诗全案",
+      cover: "assets/ppt/ppt-epic-01.webp",
+      hoverSrc: "assets/ppt/ppt-epic-02.webp",
       highlights: [
-        "以「一条中轴线」为叙事主线，左侧压线纵轴导航贯穿 15 页，四站航线把一节 45 分钟的课讲成一次打卡之旅。",
-        "暖宣米白底配故宫朱红、墨藏青与黛青松绿克制四色，实绘地图、原生可编辑图表与拍立得实拍墙按页型轮换，相邻两页不重复骨架。",
-        "内含 PPT 原生触发器「点击归位」课堂小游戏，并配套教学设计、导学案与逐字稿四件套，页码严丝合缝。"
+        "跳出传统工程汇报的呆板蓝白模板，以「楚汉镜鉴·萧何镇关中」为叙事母题，打造三联电影海报级暗金目录页。",
+        "封面将古代雄关城楼与远景现代超级厂房、塔吊暮光融于同一幅画卷，鎏金飞白书法配朱红篆印气势磅礴。",
+        "内页既有暖光粮仓沙盘的叙事过渡，也用暗黑鎏金仪表圆环稳稳托住 98.44% 等一线工程量化实绩。"
       ],
       slides: [
-        { src: "assets/ppt/ppt-edu-01.webp", caption: "情境导入 · 中轴线申遗成功与四站航线" },
-        { src: "assets/ppt/ppt-edu-02.webp", caption: "自然地理 · 实绘地形图与地形 / 河流 / 气候三叠卡" },
-        { src: "assets/ppt/ppt-edu-03.webp", caption: "城市职能 · 八边形辐射四大中心定位" },
-        { src: "assets/ppt/ppt-edu-04.webp", caption: "古都礼序 · 旧城平面图、大数字与世界遗产拍立得墙" }
+        { src: "assets/ppt/ppt-epic-01.webp", caption: "三联电影级目录 · 前线困局 / 后方托举 / 体系固本" },
+        { src: "assets/ppt/ppt-epic-02.webp", caption: "暗金史诗主封面 · 古今建筑同框与鎏金飞白主标" },
+        { src: "assets/ppt/ppt-epic-03.webp", caption: "第二篇章过渡页 · 暖灯粮仓实景与立体战略沙盘" },
+        { src: "assets/ppt/ppt-epic-04.webp", caption: "量化成效页 · 暗金环形仪表与现场实景双框排布" }
       ]
     },
     {
-      id: "ppt-eco",
+      id: "ppt-celadon",
       index: "03",
-      category: "新国风青绿 × 3D 生态沙盘",
-      title: "绿脉焕新 · 创新大赛生态治水全案",
-      cover: "assets/ppt/ppt-eco-01.webp",
-      hoverSrc: "assets/ppt/ppt-eco-02.webp",
+      category: "宋瓷翡翠织锦 × 医疗高定",
+      title: "青瓷高定 · 重点学科申报汇报全案",
+      cover: "assets/ppt/ppt-celadon-01.webp",
+      hoverSrc: "assets/ppt/ppt-celadon-02.webp",
       highlights: [
-        "封面融合千里江山青绿烟岚、鎏金肌理书法与实景生态湿地，水波流光自然串联核心标题与赛道信息。",
-        "项目概述页以 3D 剖面生态湿地沙盘镇场，上方悬浮三枚鎏金底座核心数据，四周暗翠琉璃框形成高密度有序结构。",
-        "内页涵盖峡谷大字时间轴与 3D 立体地形流域风险图，每一页版式各不相同且统一青绿鎏金格调。"
+        "以深翠织锦丝绸肌理搭配鎏金银杏叶刺绣作底，将现代曲面玻璃建筑柔和融入东方雅致色调，高级克制不浮夸。",
+        "目录页采用深青瓷中式切角牌匾配暖白细金边长条与立体金徽，视觉呼吸感与层次感兼备。",
+        "数据与架构内页在温润青白底上构筑 2.5D 悬浮卡片与闭环流程图，兼顾评审高密度阅读与画册级美感（院名已脱敏）。"
       ],
       slides: [
-        { src: "assets/ppt/ppt-eco-01.webp", caption: "新国风青绿封面 · 烟岚远山、鎏金肌理书法与湿地实景融合" },
-        { src: "assets/ppt/ppt-eco-02.webp", caption: "3D 生态沙盘总览 · 四阶湿地剖面模型与鎏金指标底座" },
-        { src: "assets/ppt/ppt-eco-03.webp", caption: "缘起脉络页 · 青绿峡谷河流与半透明墨绿时间轴" },
-        { src: "assets/ppt/ppt-eco-04.webp", caption: "行业痛点页 · 3D 立体流域地形图与多维实证案例卡" }
+        { src: "assets/ppt/ppt-celadon-01.webp", caption: "青瓷高定封面 · 翡翠丝绸织锦、烫金银杏刺绣与现代建筑" },
+        { src: "assets/ppt/ppt-celadon-02.webp", caption: "翡翠织锦目录页 · 中式切角牌匾与立体金徽阶梯排布" },
+        { src: "assets/ppt/ppt-celadon-03.webp", caption: "学科优势对比页 · 青白柔光底上的 2.5D 指标矩阵" },
+        { src: "assets/ppt/ppt-celadon-04.webp", caption: "诊疗模式架构页 · 急危重症救治与多学科协同闭环图" }
       ]
     },
     {
@@ -166,44 +129,6 @@ window.SITE_CONFIG = {
         { src: "assets/ppt/ppt-open-01.webp", video: "assets/ppt/ppt-open-loop.mp4", caption: "动态预览 · 对白逐条揭示 → 现场问题 → 反问 → 同页切入封面" },
         { src: "assets/ppt/ppt-open-01.webp", caption: "第一幕 · 现场对话与三个问题" },
         { src: "assets/ppt/ppt-open-02.webp", caption: "第二幕 · 同页淡出后的项目封面" }
-      ]
-    },
-    {
-      id: "ppt-epic",
-      index: "05",
-      category: "暗金电影感 × 古今镜鉴",
-      title: "关中策 · 大型标杆工程暗金史诗全案",
-      cover: "assets/ppt/ppt-epic-01.webp",
-      hoverSrc: "assets/ppt/ppt-epic-02.webp",
-      highlights: [
-        "跳出传统工程汇报的呆板蓝白模板，以「楚汉镜鉴·萧何镇关中」为叙事母题，打造三联电影海报级暗金目录页。",
-        "封面将古代雄关城楼与远景现代超级厂房、塔吊暮光融于同一幅画卷，鎏金飞白书法配朱红篆印气势磅礴。",
-        "内页既有暖光粮仓沙盘的叙事过渡，也用暗黑鎏金仪表圆环稳稳托住 98.44% 等一线工程量化实绩。"
-      ],
-      slides: [
-        { src: "assets/ppt/ppt-epic-01.webp", caption: "三联电影级目录 · 前线困局 / 后方托举 / 体系固本" },
-        { src: "assets/ppt/ppt-epic-02.webp", caption: "暗金史诗主封面 · 古今建筑同框与鎏金飞白主标" },
-        { src: "assets/ppt/ppt-epic-03.webp", caption: "第二篇章过渡页 · 暖灯粮仓实景与立体战略沙盘" },
-        { src: "assets/ppt/ppt-epic-04.webp", caption: "量化成效页 · 暗金环形仪表与现场实景双框排布" }
-      ]
-    },
-    {
-      id: "ppt-celadon",
-      index: "06",
-      category: "宋瓷翡翠织锦 × 医疗高定",
-      title: "青瓷高定 · 重点学科申报汇报全案",
-      cover: "assets/ppt/ppt-celadon-01.webp",
-      hoverSrc: "assets/ppt/ppt-celadon-02.webp",
-      highlights: [
-        "以深翠织锦丝绸肌理搭配鎏金银杏叶刺绣作底，将现代曲面玻璃建筑柔和融入东方雅致色调，高级克制不浮夸。",
-        "目录页采用深青瓷中式切角牌匾配暖白细金边长条与立体金徽，视觉呼吸感与层次感兼备。",
-        "数据与架构内页在温润青白底上构筑 2.5D 悬浮卡片与闭环流程图，兼顾评审高密度阅读与画册级美感（院名已脱敏）。"
-      ],
-      slides: [
-        { src: "assets/ppt/ppt-celadon-01.webp", caption: "青瓷高定封面 · 翡翠丝绸织锦、烫金银杏刺绣与现代建筑" },
-        { src: "assets/ppt/ppt-celadon-02.webp", caption: "翡翠织锦目录页 · 中式切角牌匾与立体金徽阶梯排布" },
-        { src: "assets/ppt/ppt-celadon-03.webp", caption: "学科优势对比页 · 青白柔光底上的 2.5D 指标矩阵" },
-        { src: "assets/ppt/ppt-celadon-04.webp", caption: "诊疗模式架构页 · 急危重症救治与多学科协同闭环图" }
       ]
     }
   ],
@@ -304,6 +229,12 @@ window.SITE_CONFIG = {
     },
     {
       code: "04",
+      title: "SolidWorks 三维建模与工程图",
+      meta: "三维 CAD · 零件 / 装配 / 工程图",
+      desc: "从草图约束、特征建模到装配体与工程图出图，用实训零件讲清楚设计意图、尺寸与公差标注。"
+    },
+    {
+      code: "05",
       title: "机械制图 CAD 与专业建设",
       meta: "机电一体化中级工程师 · 双师型教师",
       desc: "机械设计制造及其自动化本科背景，深度参与 2022–2026 级多专业人才培养方案编制与中青年课题。"

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>黄欣铭 — 高定汇报 PPT · 科普动画 · 工科教学</title>
-  <meta name="description" content="黄欣铭个人作品站：高校机电专业教师，做高定汇报 PPT、讲课比赛课件、科普动画与教学小工具。" />
+  <title>黄欣铭 — 工科科普 · 机电教学 · 定制 PPT</title>
+  <meta name="description" content="黄欣铭：高校机电教师，在公众号、视频号和抖音做工科科普；教液压、电工、SolidWorks 三维建模；也接定制精美的汇报 PPT。" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%23181321'/%3E%3Crect x='1.5' y='1.5' width='25' height='25' rx='7' fill='none' stroke='%23cbb9ec' stroke-width='1.5'/%3E%3Cpath d='M9.5 8.5V19.5M18.5 8.5V19.5M9.5 14H18.5' stroke='%23e5c689' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.loli.net" crossorigin />
   <link rel="preconnect" href="https://gstatic.loli.net" crossorigin />
   <link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 <body>
   <!-- 顶部极细滚动进度条 -->
@@ -20,6 +20,7 @@
   <div class="ambient-layer" aria-hidden="true">
     <div class="ambient-orb orb-a"></div>
     <div class="ambient-orb orb-b"></div>
+    <div class="ambient-orb orb-c"></div>
     <div class="cursor-glow" id="cursorGlow"></div>
   </div>
 
@@ -48,9 +49,9 @@
       <nav class="nav" id="mainNav" aria-label="主导航">
         <span class="nav-pill-bg" id="navPillBg" aria-hidden="true"></span>
         <a href="#intro" class="nav-link" data-sec="intro">关于我</a>
-        <a href="#ppt" class="nav-link" data-sec="ppt">PPT 全案</a>
-        <a href="#video" class="nav-link" data-sec="video">动态影像</a>
+        <a href="#video" class="nav-link" data-sec="video">科普创作</a>
         <a href="#about" class="nav-link" data-sec="about">课程与工具</a>
+        <a href="#ppt" class="nav-link" data-sec="ppt">PPT 定制</a>
       </nav>
 
       <div class="header-right">
@@ -66,9 +67,9 @@
 
     <div class="mobile-nav" id="mobileNav" hidden>
       <a href="#intro">00 · 关于我</a>
-      <a href="#ppt">01 · PPT 全案</a>
-      <a href="#video">02 · 动态影像</a>
-      <a href="#about">03 · 课程与工具</a>
+      <a href="#video">01 · 科普创作</a>
+      <a href="#about">02 · 课程与工具</a>
+      <a href="#ppt">03 · PPT 定制</a>
       <a href="#contact">04 · 微信联系</a>
     </div>
   </header>
@@ -81,13 +82,13 @@
           <p class="hero-eyebrow">你好，我是黄欣铭</p>
           <h1 class="hero-title">
             <span>复杂的内容，</span>
-            <span class="lilac">讲清楚，也做漂亮。</span>
+            <span class="shimmer">讲清楚，也做漂亮。</span>
           </h1>
-          <p class="hero-sub">高校机电教师 · 高定汇报 PPT 与科普动画设计<br />用工科拆结构的方法，把难讲的内容做得一眼看懂。</p>
+          <p class="hero-sub">高校机电教师 · 工科科普创作者<br />在公众号、视频号和抖音讲身边的工程原理，也做定制精美的汇报 PPT。</p>
 
           <div class="hero-cta-row">
             <div class="hero-btn-group">
-              <a href="#ppt" class="btn-primary">看作品 <span aria-hidden="true">↓</span></a>
+              <a href="#video" class="btn-primary">看作品 <span aria-hidden="true">↓</span></a>
               <a href="#contact" class="btn-ghost">微信联系</a>
             </div>
           </div>
@@ -113,12 +114,20 @@
         </div>
       </div>
 
-      <!-- 服务过的客户类型（不点名） -->
-      <div class="container client-strip reveal" style="--d:200ms">
-        <span class="client-label">服务过</span>
-        <ul class="client-list">
-          <li>三甲医院</li><li>电网与国企</li><li>国有银行</li><li>政府部门</li><li>高校与职校</li><li>大学生竞赛团队</li><li>制造企业</li>
-        </ul>
+      <!-- 科普平台 + 关键词跑马灯 -->
+      <div class="container platform-strip reveal" style="--d:200ms">
+        <span class="platform-label">科普更新于</span>
+        <div class="platform-chips">
+          <a class="pf-chip pf-gzh" href="#social"><i></i>公众号</a>
+          <a class="pf-chip pf-sph" href="#social"><i></i>视频号</a>
+          <a class="pf-chip pf-dy" href="#social"><i></i>抖音</a>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>电磁脱扣</span><span>压电陶瓷</span><span>杠杆原理</span><span>液压回路</span><span>SolidWorks 三维</span><span>电工实训</span><span>成语故事</span><span>定制 PPT</span>
+          <span>电磁脱扣</span><span>压电陶瓷</span><span>杠杆原理</span><span>液压回路</span><span>SolidWorks 三维</span><span>电工实训</span><span>成语故事</span><span>定制 PPT</span>
+        </div>
       </div>
     </section>
 
@@ -132,10 +141,10 @@
             <span class="lilac">是把东西讲明白的本事。</span>
           </h2>
           <p class="intro-p">
-            我是黄欣铭，机电一体化中级工程师，本科毕业于厦门大学嘉庚学院机械设计制造及其自动化专业。日常在高校负责《液压与气压传动》《电工电子技术》《智能产品安装与调试》等专业课与实训教学。
+            我是黄欣铭，机电一体化中级工程师，本科毕业于厦门大学嘉庚学院机械设计制造及其自动化专业。日常在高校负责《液压与气压传动》《电工电子技术》《SolidWorks 三维建模》《智能产品安装与调试》等专业课与实训教学。
           </p>
           <p class="intro-p">
-            习惯用工科拆解结构的方法来做设计：工作之外，专注工业智造、新国风、暗金电影感与高定汇报类 PPT 视觉全案，也持续用 AI 自动化流程制作科普动画和实用小工具。
+            兴趣比较杂，到处都想试试：课余在公众号、视频号和抖音做科普，用 3D 动画和手绘分镜把空气开关、打火机这些身边的原理讲明白；也接定制精美的汇报 PPT，顺手写点课堂小工具。
           </p>
         </div>
 
@@ -157,15 +166,106 @@
       </div>
     </section>
 
-    <!-- 板块 01：PPT 视觉设计（同页双风格实时拉幕转场 + 4 大精品全案） -->
+    <!-- 板块 01：工科科普创作（视频 + 平台 + 成语画卷） -->
+    <section class="section section-alt" id="video">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="sec-kicker">01 / Science Stories</span>
+            <h2 class="sec-title">工科科普<span class="sec-sub">把身边的原理讲明白</span></h2>
+          </div>
+          <p class="sec-hint"><span class="hint-hover">科普卡片悬停即播动态预览 · 点击全屏观看完整有声成片</span><span class="hint-touch">左右滑动浏览 · 点击观看完整有声成片</span></p>
+        </div>
+
+        <div class="science-grid" id="scienceGrid"></div>
+
+        <!-- 三个平台 -->
+        <div class="platform-grid">
+          <a class="platform-card pf-gzh reveal" href="#social">
+            <span class="pf-badge">公众号</span>
+            <b>夜深在故事里自刎</b>
+            <span>科普长文与 AI 实战笔记</span>
+          </a>
+          <a class="platform-card pf-sph reveal" style="--d:80ms" href="#social">
+            <span class="pf-badge">视频号</span>
+            <b>鸭先知10</b>
+            <span>科普动画短视频</span>
+          </a>
+          <a class="platform-card pf-dy reveal" style="--d:160ms" href="#social">
+            <span class="pf-badge">抖音</span>
+            <b>同步更新</b>
+            <span>竖屏科普与成语故事</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="reel-block reveal">
+        <div class="container reel-header">
+          <span class="reel-label">成语故事 48+ 期  ×  手绘分镜视觉实验</span>
+          <span class="reel-tip"><span class="hint-hover">悬停暂停 · </span>点击放大原画</span>
+        </div>
+        <div class="reel-viewport" id="reelViewport">
+          <div class="reel-track" id="reelTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块 03：极简 3 入口卡（详情收进侧滑抽屉） -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="sec-kicker">02 / Teaching &amp; Craft</span>
+            <h2 class="sec-title">课程、工具与写作沉淀</h2>
+          </div>
+          <p class="sec-hint"><span class="hint-hover">点击任意卡片，从右侧抽屉展开详细内容与在线体验</span><span class="hint-touch">左右滑动浏览 · 点击卡片展开详细内容与在线体验</span></p>
+        </div>
+
+        <div class="craft-row">
+          <button type="button" class="craft-card reveal" data-drawer="courses">
+            <span class="craft-thumb"><img src="assets/craft/craft-courses.webp" alt="液压与气压传动实训台" loading="lazy" /></span>
+            <span class="craft-num">01</span>
+            <h3 class="craft-title">高校工科课程</h3>
+            <p class="craft-line">液压 · 电工实训 · SolidWorks 三维 · 智能产品 · 机械制图</p>
+            <span class="craft-more">展开课程体系 →</span>
+          </button>
+
+          <button type="button" class="craft-card reveal" style="--d:90ms" data-drawer="tools">
+            <span class="craft-thumb"><img src="assets/craft/craft-tools.webp" alt="课堂点名助手界面" loading="lazy" /></span>
+            <span class="craft-num">02</span>
+            <h3 class="craft-title">自研工具与开源</h3>
+            <p class="craft-line">课堂点名助手 V16 在线体验 · MIT 文档守护规则</p>
+            <span class="craft-more">打开体验与源码 →</span>
+          </button>
+
+          <button type="button" class="craft-card reveal" style="--d:180ms" data-drawer="writing">
+            <span class="craft-thumb"><img src="assets/craft/craft-notes.webp" alt="AI 实战笔记与可复制提示词" loading="lazy" /></span>
+            <span class="craft-num">03</span>
+            <h3 class="craft-title">AI 实战方法笔记</h3>
+            <p class="craft-line">5 篇精选工作流与交付质检 · 附可复制提示词</p>
+            <span class="craft-more">阅读精选笔记 →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块 03：定制 PPT（4 套精选 + 做法展示） -->
     <section class="section section-alt" id="ppt">
       <div class="container">
         <div class="sec-head reveal">
           <div>
-            <span class="sec-kicker">01 / Visual Presentation</span>
-            <h2 class="sec-title">PPT 视觉全案精选</h2>
+            <span class="sec-kicker">03 / Custom Slides</span>
+            <h2 class="sec-title">定制 PPT · 精选 4 套</h2>
           </div>
           <p class="sec-hint"><span class="hint-hover">悬停自动转场预览内页 · 点击全屏滑切翻看</span><span class="hint-touch">左右滑动浏览 · 点击卡片全屏翻看内页</span>（客户信息均已脱敏）</p>
+        </div>
+
+        <!-- 服务过的客户类型（不点名） -->
+        <div class="client-strip reveal">
+          <span class="client-label">服务过</span>
+          <ul class="client-list">
+            <li>三甲医院</li><li>电网与国企</li><li>国有银行</li><li>政府部门</li><li>高校与职校</li><li>大学生竞赛团队</li><li>制造企业</li>
+          </ul>
         </div>
 
         <!-- 精选作品画廊 -->
@@ -205,70 +305,6 @@
       </div>
     </section>
 
-    <!-- 板块 02：动态影像与视觉画卷 -->
-    <section class="section" id="video">
-      <div class="container">
-        <div class="sec-head reveal">
-          <div>
-            <span class="sec-kicker">02 / Motion &amp; AI Video</span>
-            <h2 class="sec-title">动态影像与自动化视觉</h2>
-          </div>
-          <p class="sec-hint"><span class="hint-hover">科普卡片悬停即播动态预览 · 点击全屏观看完整有声成片</span><span class="hint-touch">左右滑动浏览 · 点击观看完整有声成片</span></p>
-        </div>
-
-        <div class="science-grid" id="scienceGrid"></div>
-      </div>
-
-      <div class="reel-block reveal">
-        <div class="container reel-header">
-          <span class="reel-label">成语故事 48+ 期  ×  手绘分镜视觉实验</span>
-          <span class="reel-tip"><span class="hint-hover">悬停暂停 · </span>点击放大原画</span>
-        </div>
-        <div class="reel-viewport" id="reelViewport">
-          <div class="reel-track" id="reelTrack"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 板块 03：极简 3 入口卡（详情收进侧滑抽屉） -->
-    <section class="section section-alt" id="about">
-      <div class="container">
-        <div class="sec-head reveal">
-          <div>
-            <span class="sec-kicker">03 / Teaching &amp; Craft</span>
-            <h2 class="sec-title">课程、工具与写作沉淀</h2>
-          </div>
-          <p class="sec-hint">点击任意卡片，从右侧抽屉展开详细内容与在线体验</p>
-        </div>
-
-        <div class="craft-row">
-          <button type="button" class="craft-card reveal" data-drawer="courses">
-            <span class="craft-thumb"><img src="assets/craft/craft-courses.webp" alt="液压与气压传动实训台" loading="lazy" /></span>
-            <span class="craft-num">01</span>
-            <h3 class="craft-title">高校工科课程</h3>
-            <p class="craft-line">液压 · 电工实训 · 智能产品 · 机械制图 CAD</p>
-            <span class="craft-more">展开课程体系 →</span>
-          </button>
-
-          <button type="button" class="craft-card reveal" style="--d:90ms" data-drawer="tools">
-            <span class="craft-thumb"><img src="assets/craft/craft-tools.webp" alt="课堂点名助手界面" loading="lazy" /></span>
-            <span class="craft-num">02</span>
-            <h3 class="craft-title">自研工具与开源</h3>
-            <p class="craft-line">课堂点名助手 V16 在线体验 · MIT 文档守护规则</p>
-            <span class="craft-more">打开体验与源码 →</span>
-          </button>
-
-          <button type="button" class="craft-card reveal" style="--d:180ms" data-drawer="writing">
-            <span class="craft-thumb"><img src="assets/craft/craft-notes.webp" alt="AI 实战笔记与可复制提示词" loading="lazy" /></span>
-            <span class="craft-num">03</span>
-            <h3 class="craft-title">AI 实战方法笔记</h3>
-            <p class="craft-line">5 篇精选工作流与交付质检 · 附可复制提示词</p>
-            <span class="craft-more">阅读精选笔记 →</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
     <!-- 板块 04：极简微信二维码联系区（不放邮箱） -->
     <section class="section contact-section" id="contact">
       <div class="container contact-layout">
@@ -278,7 +314,9 @@
             <span>欢迎聊聊</span>
             <span class="lilac">你的想法。</span>
           </h2>
-          <p class="contact-desc">高定汇报 PPT · 讲课比赛课件 · 科普与动画视频 · 教学数字化与 AI 交流</p>
+          <p class="contact-desc">科普内容合作 · 定制精美 PPT · 工科教学与 AI 交流</p>
+
+          <p class="process-title">定制 PPT 的合作方式</p>
 
           <ol class="process">
             <li>
@@ -309,7 +347,7 @@
               <div class="social-meta">
                 <span class="social-kind">公众号</span>
                 <b>夜深在故事里自刎</b>
-                <small>长文与 AI 实战笔记</small>
+                <small>科普长文与 AI 实战笔记</small>
               </div>
             </div>
             <div class="social-card">
@@ -317,7 +355,7 @@
               <div class="social-meta">
                 <span class="social-kind">视频号</span>
                 <b>鸭先知10</b>
-                <small>动画与短视频作品</small>
+                <small>科普动画短视频</small>
               </div>
             </div>
           </div>
@@ -359,7 +397,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data.js?v=7"></script>
-  <script src="app.js?v=7"></script>
+  <script src="data.js?v=8"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
