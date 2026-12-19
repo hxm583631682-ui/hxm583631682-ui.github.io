@@ -88,8 +88,8 @@
   /* ============================================================
      2. 渲染个人轻量标签与专注方向
      ============================================================ */
-  $("#identityTags").innerHTML = cfg.identityTags
-    .map((t) => `<span class="id-tag ${t.primary ? "primary" : ""}">${t.label}</span>`)
+  $("#profileStats").innerHTML = (cfg.stats || [])
+    .map((s) => `<div class="stat"><span class="stat-num">${s.num}</span><span class="stat-label">${s.label}</span></div>`)
     .join("");
 
   $("#profileFocus").innerHTML = cfg.profileFocus
@@ -260,11 +260,10 @@
                <span class="ppt-live">● 动态演示</span>`
             : `<img class="img-main" src="${p.cover}" alt="${p.title}" loading="lazy" />
                <img class="img-hover" src="${p.hoverSrc}" alt="" loading="lazy" />`}
-          <span class="ppt-count">${p.pages || p.slides.length + " 页"}</span>
         </div>
         <div class="ppt-foot">
           <span class="ppt-foot-title">${p.title}</span>
-          <span class="ppt-foot-cat">${p.category}</span>
+          <span class="ppt-foot-cat">${p.category} · ${p.pages || p.slides.length + " 页"}</span>
         </div>
       </article>`)
     .join("");
@@ -719,6 +718,13 @@
     const spyObs = new IntersectionObserver((entries) => {
       entries.forEach((en) => {
         if (en.isIntersecting) {
+          const hit = navLinks.find((l) => l.dataset.sec === en.target.id);
+          if (!hit) {
+            navLinks.forEach((l) => l.classList.remove("active"));
+            activeNavEl = null;
+            navPill.style.opacity = "0";
+            return;
+          }
           navLinks.forEach((l) => {
             const match = l.dataset.sec === en.target.id;
             l.classList.toggle("active", match);

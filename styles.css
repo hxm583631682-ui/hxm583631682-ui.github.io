@@ -9,7 +9,7 @@
   --surface-2: #251e33;
   --text: #f4f0f9;
   --text-2: #b8afc8;
-  --text-3: #837a96;
+  --text-3: #9a91ad;
   --lilac: #cbb9ec;
   --lilac-bright: #e3d7fb;
   --gold: #e5c689;
@@ -306,10 +306,12 @@ button { font-family: inherit; color: inherit; }
    首屏 Hero：宋体高级展示 + 电影感轮播舞台
    ============================================================ */
 .hero {
-  min-height: min(100vh, 760px);
+  min-height: min(100vh, 820px);
   display: flex;
-  align-items: center;
-  padding: 128px 0 56px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 44px;
+  padding: 128px 0 48px;
 }
 
 .hero-layout {
@@ -393,6 +395,80 @@ button { font-family: inherit; color: inherit; }
   font-size: 0.78rem;
   color: var(--text-3);
   letter-spacing: 0.02em;
+}
+
+/* 首屏主 / 次按钮 */
+.btn-primary, .btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  font-size: 0.96rem;
+  font-weight: 500;
+  transition: transform 0.25s var(--ease), background 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--lilac-bright), var(--lilac));
+  color: #140f1b;
+  box-shadow: 0 10px 30px rgba(203, 185, 236, 0.22);
+}
+
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(203, 185, 236, 0.32); }
+
+.btn-ghost {
+  border: 1px solid var(--border-hi);
+  color: var(--text);
+  background: rgba(203, 185, 236, 0.05);
+}
+
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+
+/* 服务过的客户类型 */
+.client-strip {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
+}
+
+.client-label {
+  flex-shrink: 0;
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--lilac);
+}
+
+.client-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+}
+
+.client-list li {
+  position: relative;
+  font-size: 0.9rem;
+  color: var(--text-2);
+  letter-spacing: 0.04em;
+}
+
+.client-list li + li::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.7;
 }
 
 /* 电影感轮播画布 */
@@ -502,12 +578,16 @@ button { font-family: inherit; color: inherit; }
 /* ============================================================
    通用区块头（宋体大标题 + Cormorant 英文眉标）
    ============================================================ */
-.section { padding: 104px 0; }
+.section { padding: 88px 0; }
+
+/* 标题防单字换行 */
+h1, h2, h3, .hero-title span, .intro-headline span, .contact-title span { text-wrap: balance; }
+p, li { text-wrap: pretty; }
 
 .section-alt {
-  background: linear-gradient(180deg, rgba(28, 22, 39, 0.48) 0%, rgba(19, 15, 25, 0.08) 100%);
-  border-top: 1px solid rgba(203, 185, 236, 0.07);
-  border-bottom: 1px solid rgba(203, 185, 236, 0.07);
+  background: linear-gradient(180deg, rgba(30, 24, 43, 0.72) 0%, rgba(22, 17, 31, 0.36) 100%);
+  border-top: 1px solid rgba(203, 185, 236, 0.09);
+  border-bottom: 1px solid rgba(203, 185, 236, 0.09);
 }
 
 .sec-head {
@@ -542,7 +622,7 @@ button { font-family: inherit; color: inherit; }
    板块 00：关于我（自我介绍 + 真实头像与证书整理）
    ============================================================ */
 .intro-section {
-  padding: 92px 0;
+  padding: 84px 0;
   border-top: 1px solid rgba(203, 185, 236, 0.08);
 }
 
@@ -622,6 +702,38 @@ button { font-family: inherit; color: inherit; }
   color: var(--text-2);
 }
 
+.profile-meta span { white-space: nowrap; }
+
+/* 名片数据条 */
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 14px 6px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(203, 185, 236, 0.12);
+  text-align: center;
+}
+
+.stat-num {
+  font-family: var(--font-en);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.stat-label { font-size: 0.76rem; color: var(--text-2); white-space: nowrap; }
+
 .identity-tags {
   display: flex;
   flex-wrap: wrap;
@@ -677,7 +789,83 @@ button { font-family: inherit; color: inherit; }
 /* ============================================================
    PPT 同页双风格拉幕转场对比器
    ============================================================ */
-.curtain-showcase { margin-bottom: 36px; }
+/* 做法展示：左文右拉幕 */
+.method-block {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: 48px;
+  align-items: center;
+  margin-top: 72px;
+  padding-top: 56px;
+  border-top: 1px solid var(--border);
+}
+
+.method-title {
+  margin: 0 0 22px;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  font-weight: 400;
+}
+
+.method-steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 0 0 18px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.method-steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 46px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+.method-steps li::before {
+  content: "0" counter(step);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--gold);
+}
+
+.method-steps b {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.02rem;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.method-note { margin: 0; font-size: 0.84rem; color: var(--text-3); line-height: 1.7; }
+
+.curtain-showcase { margin: 0; }
+
+.curtain-hint {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  color: #fff;
+  background: rgba(19, 15, 25, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+  white-space: nowrap;
+}
 
 .curtain-stage {
   position: relative;
@@ -846,20 +1034,20 @@ button { font-family: inherit; color: inherit; }
 
 .ppt-foot {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 13px 4px 0;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 4px 0;
 }
 
 .ppt-foot-title {
+  order: 2;
   font-family: var(--font-display);
-  font-size: 1.06rem;
+  font-size: 1.08rem;
   font-weight: 500;
   color: var(--text);
 }
 
-.ppt-foot-cat { font-size: 0.82rem; color: var(--text-3); }
+.ppt-foot-cat { order: 1; font-size: 0.8rem; color: var(--lilac); letter-spacing: 0.02em; }
 
 /* ============================================================
    板块 02：悬停即播科普大卡 + 无缝流动胶片画卷
@@ -1019,8 +1207,11 @@ button { font-family: inherit; color: inherit; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.8s var(--ease);
+  filter: saturate(0.82) brightness(0.94);
+  transition: transform 0.8s var(--ease), filter 0.5s ease;
 }
+
+.craft-card:hover .craft-thumb img { filter: none; }
 
 .craft-thumb::after {
   content: "";
@@ -1041,12 +1232,12 @@ button { font-family: inherit; color: inherit; }
 /* ============================================================
    板块 04：极简微信二维码联系区（无邮箱）
    ============================================================ */
-.contact-section { padding: 112px 0 100px; }
+.contact-section { padding: 96px 0 88px; }
 
 .contact-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 48px;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 56px;
   align-items: center;
 }
 
@@ -1059,7 +1250,80 @@ button { font-family: inherit; color: inherit; }
 }
 
 .contact-title span { display: block; }
-.contact-desc { margin: 0 0 34px; font-size: 1rem; color: var(--text-2); }
+.contact-desc { margin: 0 0 30px; font-size: 1rem; color: var(--text-2); }
+
+/* 合作流程 */
+.process {
+  list-style: none;
+  margin: 0 0 26px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 560px;
+}
+
+.process li {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border);
+}
+
+.process-num {
+  font-family: var(--font-en);
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  color: var(--gold);
+}
+
+.process b { font-family: var(--font-display); font-weight: 500; font-size: 1.02rem; }
+.process p { margin: 4px 0 0; font-size: 0.88rem; color: var(--text-2); line-height: 1.65; }
+
+.contact-reply {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-2);
+}
+
+.contact-reply a { color: var(--lilac-bright); border-bottom: 1px solid rgba(203, 185, 236, 0.35); }
+.contact-reply a:hover { color: var(--gold); border-color: var(--gold); }
+
+.contact-right { display: flex; flex-direction: column; gap: 16px; }
+
+.social-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; scroll-margin-top: 120px; }
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: linear-gradient(150deg, rgba(35, 28, 49, 0.6), rgba(20, 16, 28, 0.86));
+}
+
+.social-card img {
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  padding: 5px;
+  background: #fff;
+}
+
+.social-meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.social-kind { font-size: 0.74rem; color: var(--lilac); letter-spacing: 0.06em; }
+.social-meta b { font-family: var(--font-display); font-weight: 500; font-size: 0.98rem; }
+.social-meta small { font-size: 0.78rem; color: var(--text-3); }
 
 .contact-links { display: flex; flex-wrap: wrap; gap: 14px; }
 
@@ -1206,7 +1470,8 @@ button { font-family: inherit; color: inherit; }
   color: var(--text-3);
 }
 
-.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .footer-inner a:hover { color: var(--lilac-bright); }
 .footer-inner a { white-space: nowrap; }
 
@@ -1484,10 +1749,17 @@ button { font-family: inherit; color: inherit; }
    响应式适配
    ============================================================ */
 @media (max-width: 980px) {
-  .hero { min-height: auto; padding: 108px 0 56px; }
-  .hero-layout, .intro-grid, .contact-layout { grid-template-columns: 1fr; gap: 36px; }
+  .hero { min-height: auto; padding: 108px 0 48px; gap: 36px; }
+  .hero-layout, .intro-grid, .contact-layout, .method-block { grid-template-columns: 1fr; gap: 36px; }
   .ppt-gallery, .science-grid, .craft-row { grid-template-columns: 1fr; }
   .sec-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
+
+/* 平板横屏：首屏两栏更均衡 */
+@media (min-width: 981px) and (max-width: 1200px) {
+  .hero { min-height: auto; padding: 120px 0 44px; }
+  .hero-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; }
+  .method-block { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 36px; }
 }
 
 @media (max-width: 820px) {
@@ -1505,6 +1777,37 @@ button { font-family: inherit; color: inherit; }
   .curtain-badge { bottom: 10px; padding: 4px 10px; font-size: 0.72rem; }
   .badge-left { left: 10px; }
   .badge-right { right: 10px; }
+  .section { padding: 64px 0; }
+  .intro-section { padding: 64px 0; }
+  .contact-section { padding: 72px 0 64px; }
+
+  /* 手机：作品与科普卡片改为左右滑动 */
+  .ppt-gallery, .science-grid {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0 -16px;
+    padding: 0 16px 10px;
+    scroll-padding: 0 16px;
+    scrollbar-width: none;
+  }
+  .ppt-gallery::-webkit-scrollbar, .science-grid::-webkit-scrollbar { display: none; }
+  .ppt-item, .sci-card { flex: 0 0 86%; scroll-snap-align: start; }
+  .ppt-item:hover .ppt-frame { transform: none; }
+  .ppt-foot-title { font-size: 1rem; }
+
+  .hero-btn-group { gap: 12px; }
+  .btn-primary, .btn-ghost { height: 44px; padding: 0 20px; font-size: 0.92rem; }
+  .client-strip { flex-direction: column; align-items: flex-start; gap: 10px; padding-top: 20px; }
+  .client-list { gap: 8px; }
+  .client-list li { font-size: 0.82rem; padding: 4px 11px; border: 1px solid var(--border); border-radius: 999px; }
+  .client-list li + li::before { display: none; }
+
+  .profile-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .method-block { margin-top: 48px; padding-top: 40px; }
+  .social-row { grid-template-columns: 1fr; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
 }
 
 /* 系统开启「减少动态」时：关闭自动轮播视觉、跑马灯与模糊入场 */

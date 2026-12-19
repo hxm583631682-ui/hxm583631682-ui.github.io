@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://gstatic.loli.net" crossorigin />
   <link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <!-- 顶部极细滚动进度条 -->
@@ -51,7 +51,6 @@
         <a href="#ppt" class="nav-link" data-sec="ppt">PPT 全案</a>
         <a href="#video" class="nav-link" data-sec="video">动态影像</a>
         <a href="#about" class="nav-link" data-sec="about">课程与工具</a>
-        <a href="#contact" class="nav-link" data-sec="contact">联系</a>
       </nav>
 
       <div class="header-right">
@@ -88,8 +87,8 @@
 
           <div class="hero-cta-row">
             <div class="hero-btn-group">
-              <a href="#ppt" class="link-cta">进入作品馆 <span aria-hidden="true">↓</span></a>
-              <a href="#intro" class="link-cta-soft">认识我</a>
+              <a href="#ppt" class="btn-primary">看作品 <span aria-hidden="true">↓</span></a>
+              <a href="#contact" class="btn-ghost">微信联系</a>
             </div>
           </div>
         </div>
@@ -113,6 +112,14 @@
           </div>
         </div>
       </div>
+
+      <!-- 服务过的客户类型（不点名） -->
+      <div class="container client-strip reveal" style="--d:200ms">
+        <span class="client-label">服务过</span>
+        <ul class="client-list">
+          <li>三甲医院</li><li>电网与国企</li><li>国有银行</li><li>政府部门</li><li>高校与职校</li><li>大学生竞赛团队</li><li>制造企业</li>
+        </ul>
+      </div>
     </section>
 
     <!-- 板块 00：关于我（个人头像 + 简洁自我介绍） -->
@@ -121,8 +128,8 @@
         <div class="intro-story reveal">
           <span class="sec-kicker">00 / About Me</span>
           <h2 class="intro-headline">
-            <span>白天在高校讲台教机电，</span>
-            <span class="lilac">课余把复杂内容做成高级视觉。</span>
+            <span>讲台上练出来的，</span>
+            <span class="lilac">是把东西讲明白的本事。</span>
           </h2>
           <p class="intro-p">
             我是黄欣铭，机电一体化中级工程师，本科毕业于厦门大学嘉庚学院机械设计制造及其自动化专业。日常在高校负责《液压与气压传动》《电工电子技术》《智能产品安装与调试》等专业课与实训教学。
@@ -139,11 +146,11 @@
             </div>
             <div class="profile-id">
               <div class="profile-name">黄欣铭</div>
-              <div class="profile-meta">机电一体化中级工程师 · 高校教师 · 福建</div>
+              <div class="profile-meta"><span>机电一体化中级工程师</span> · <span>高校双师型教师</span> · <span>福建</span></div>
             </div>
           </div>
 
-          <div class="identity-tags" id="identityTags"></div>
+          <div class="profile-stats" id="profileStats"></div>
 
           <div class="profile-focus" id="profileFocus"></div>
         </aside>
@@ -158,34 +165,43 @@
             <span class="sec-kicker">01 / Visual Presentation</span>
             <h2 class="sec-title">PPT 视觉全案精选</h2>
           </div>
-          <p class="sec-hint"><span class="hint-hover">悬停自动转场预览内页 · 点击全屏滑切翻看</span><span class="hint-touch">点击卡片全屏滑切翻看内页</span>（客户信息均已脱敏）</p>
+          <p class="sec-hint"><span class="hint-hover">悬停自动转场预览内页 · 点击全屏滑切翻看</span><span class="hint-touch">左右滑动浏览 · 点击卡片全屏翻看内页</span>（客户信息均已脱敏）</p>
         </div>
 
-        <!-- 交互王炸：同页双风格实时拉幕转场对比器 -->
-        <div class="curtain-showcase reveal">
-          <div class="curtain-stage" id="curtainStage" aria-label="同页双风格拉幕对比">
-            <img class="curtain-img curtain-base" id="curtainRightImg" alt="星辉精工蓝白方案" />
-            <div class="curtain-clip" id="curtainClip">
-              <img class="curtain-img" id="curtainLeftImg" alt="暗夜光铸黑金方案" />
-            </div>
-
-            <span class="curtain-badge badge-left" id="curtainLeftLabel">暗夜光铸黑金</span>
-            <span class="curtain-badge badge-right" id="curtainRightLabel">星辉精工蓝白</span>
-
-            <div class="curtain-handle" id="curtainHandle" role="slider" tabindex="0" aria-label="拖动对比两种 PPT 风格" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50">
-              <span class="handle-line"></span>
-              <span class="handle-knob" aria-hidden="true">‹ ›</span>
-            </div>
-          </div>
-
-          <div class="curtain-caption">
-            <strong id="curtainTitle"></strong>
-            <span id="curtainSubtitle"></span>
-          </div>
-        </div>
-
-        <!-- 2×2 高颜值精品画廊 -->
+        <!-- 精选作品画廊 -->
         <div class="ppt-gallery" id="pptGallery"></div>
+
+        <!-- 做法展示：同一页的两层（拉幕对比） -->
+        <div class="method-block reveal">
+          <div class="method-text">
+            <span class="sec-kicker">How I Build</span>
+            <h3 class="method-title" id="curtainTitle"></h3>
+            <ol class="method-steps">
+              <li><b>无字底图</b>先做整页氛围底图，不带任何文字，根源上避免 AI 乱码字。</li>
+              <li><b>透明组件</b>主视觉插画、立体徽章、卡片底座单独出透明图，能挪位、能复用。</li>
+              <li><b>原生文字与图表</b>标题、正文和数据全部用 PPT 原生对象，客户拿到就能直接改。</li>
+            </ol>
+            <p class="method-note" id="curtainSubtitle"></p>
+          </div>
+
+          <div class="curtain-showcase">
+            <div class="curtain-stage" id="curtainStage" aria-label="同页分层拉幕对比">
+              <img class="curtain-img curtain-base" id="curtainRightImg" alt="原生文字成品" />
+              <div class="curtain-clip" id="curtainClip">
+                <img class="curtain-img" id="curtainLeftImg" alt="底图与透明组件" />
+              </div>
+
+              <span class="curtain-badge badge-left" id="curtainLeftLabel"></span>
+              <span class="curtain-badge badge-right" id="curtainRightLabel"></span>
+              <span class="curtain-hint" aria-hidden="true">⟷ 拖动中线对比</span>
+
+              <div class="curtain-handle" id="curtainHandle" role="slider" tabindex="0" aria-label="拖动对比底图层与成品" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50">
+                <span class="handle-line"></span>
+                <span class="handle-knob" aria-hidden="true">‹ ›</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -197,7 +213,7 @@
             <span class="sec-kicker">02 / Motion &amp; AI Video</span>
             <h2 class="sec-title">动态影像与自动化视觉</h2>
           </div>
-          <p class="sec-hint"><span class="hint-hover">科普卡片悬停即播动态预览 · 点击全屏观看完整有声成片</span><span class="hint-touch">点击卡片全屏观看完整有声成片</span></p>
+          <p class="sec-hint"><span class="hint-hover">科普卡片悬停即播动态预览 · 点击全屏观看完整有声成片</span><span class="hint-touch">左右滑动浏览 · 点击观看完整有声成片</span></p>
         </div>
 
         <div class="science-grid" id="scienceGrid"></div>
@@ -262,26 +278,63 @@
             <span>欢迎聊聊</span>
             <span class="lilac">你的想法。</span>
           </h2>
-          <p class="contact-desc">高阶 PPT 视觉定制 · 科普与自动化视频 · 教学数字化与 AI 交流</p>
+          <p class="contact-desc">高定汇报 PPT · 讲课比赛课件 · 科普与动画视频 · 教学数字化与 AI 交流</p>
 
-          <div class="contact-links">
-            <a class="contact-pill" id="githubContactLink" href="https://github.com/hxm583631682-ui/nocturne-doc-guardian" target="_blank" rel="noopener noreferrer">
-              <span>GitHub 开源仓库</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
+          <ol class="process">
+            <li>
+              <span class="process-num">01</span>
+              <div><b>发需求和参考</b><p>内容、页数、使用场景和喜欢的参考图发我，先判断是评审阅读还是发布会大屏。</p></div>
+            </li>
+            <li>
+              <span class="process-num">02</span>
+              <div><b>先出定调样稿</b><p>先做 3–5 页样稿（发布会类先精修 2 页），风格确认了再往下做。</p></div>
+            </li>
+            <li>
+              <span class="process-num">03</span>
+              <div><b>分批完成并交付</b><p>按批推进，交付可编辑 PPTX（字体嵌入）与审阅 PDF。</p></div>
+            </li>
+          </ol>
+
+          <p class="contact-reply"><span class="status-dot" aria-hidden="true"></span>通常 24 小时内回复 · <a href="https://github.com/hxm583631682-ui/nocturne-doc-guardian" target="_blank" rel="noopener noreferrer" id="githubContactLink">GitHub 开源仓库 ↗</a></p>
         </div>
 
-        <!-- 微信二维码卡片 -->
-        <div class="wechat-card reveal" style="--d:120ms" id="wechatCard"></div>
+        <div class="contact-right reveal" style="--d:120ms">
+          <!-- 微信二维码卡片 -->
+          <div class="wechat-card" id="wechatCard"></div>
+
+          <!-- 公众号 / 视频号 -->
+          <div class="social-row" id="social">
+            <div class="social-card">
+              <img src="assets/qr-gzh.jpg" alt="公众号二维码：夜深在故事里自刎" loading="lazy" />
+              <div class="social-meta">
+                <span class="social-kind">公众号</span>
+                <b>夜深在故事里自刎</b>
+                <small>长文与 AI 实战笔记</small>
+              </div>
+            </div>
+            <div class="social-card">
+              <img src="assets/qr-sph.jpg" alt="视频号二维码：鸭先知10" loading="lazy" />
+              <div class="social-meta">
+                <span class="social-kind">视频号</span>
+                <b>鸭先知10</b>
+                <small>动画与短视频作品</small>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>黄欣铭 · 所有商业与教学展示案例均已完成脱敏</span>
-      <a href="#top">回到顶部 ↑</a>
+      <span>© 2026 黄欣铭 · 所有展示案例均已脱敏</span>
+      <nav class="footer-links" aria-label="页脚链接">
+        <a href="#social">公众号</a>
+        <a href="#social">视频号</a>
+        <a href="https://github.com/hxm583631682-ui/nocturne-doc-guardian" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">回到顶部 ↑</a>
+      </nav>
     </div>
   </footer>
 
@@ -306,7 +359,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data.js?v=6"></script>
-  <script src="app.js?v=6"></script>
+  <script src="data.js?v=7"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

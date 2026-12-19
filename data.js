@@ -11,6 +11,14 @@ window.SITE_CONFIG = {
     githubUrl: "https://github.com/hxm583631682-ui/nocturne-doc-guardian"
   },
 
+  // 名片数据条（用数字代替头衔）
+  stats: [
+    { num: "59", label: "个 PPT 项目" },
+    { num: "48+", label: "期成语动画" },
+    { num: "4", label: "门专业课" },
+    { num: "V16", label: "自研点名助手" }
+  ],
+
   // 个人轻量标签（自然克制，去简历化）
   identityTags: [
     { label: "机电一体化 · 中级工程师", primary: true },
@@ -73,8 +81,8 @@ window.SITE_CONFIG = {
 
   // PPT 同页分层拉幕对比：生图与组件层 vs 原生文字成品
   styleCompare: {
-    title: "同一页的两层：底图组件 / 原生文字",
-    subtitle: "左右拖动中线：左边是无字底图、透明 2.5D 插画与空版式骨架，右边是叠上原生可编辑文字后的成品（新中式 2.5D 地学讲课模板 · 封面）",
+    title: "一页 PPT 的两层做法",
+    subtitle: "左右拖动中线：左边是底图与透明组件，右边是叠上原生文字后的成品（新中式 2.5D 地学讲课模板 · 封面）。",
     leftLabel: "底图 + 透明组件",
     leftSrc: "assets/ppt/ppt-layers-raw.webp",
     rightLabel: "原生文字成品",
