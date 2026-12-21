@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
 
   // 名片数据条（用数字代替头衔）
   stats: [
-    { num: "3", label: "平台更新科普" },
+    { num: "15+", label: "期手绘分镜" },
     { num: "48+", label: "期成语动画" },
     { num: "5", label: "门专业课" },
     { num: "V16", label: "自研点名助手" }
@@ -28,7 +28,7 @@ window.SITE_CONFIG = {
   ],
 
   profileFocus: [
-    { label: "科普创作", value: "公众号 · 视频号 · 抖音" },
+    { label: "科普创作", value: "公众号 · 视频号 · 科普动画" },
     { label: "工科教学", value: "机电实训 · SolidWorks · 点名助手" },
     { label: "PPT 定制", value: "工业 · 医疗 · 竞赛 · 电影感汇报" }
   ],
