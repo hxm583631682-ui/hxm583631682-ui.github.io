@@ -358,6 +358,29 @@
     .join("");
   $("#reelTrack").innerHTML = reelHtml + reelHtml;
 
+  /* 小时候的游戏重做：封面卡 + 竖屏视频 + 试玩链接 */
+  const gameRail = $("#gameRail");
+  if (gameRail && cfg.retroGames) {
+    gameRail.innerHTML = cfg.retroGames
+      .map((g, i) => `
+        <article class="game-card reveal" style="--d:${(i % 3) * 70}ms">
+          <div class="game-cover" ${g.video ? `role="button" tabindex="0" data-game-video="${g.id}"` : ""}>
+            <img src="${g.cover}" alt="${g.title} 封面" loading="lazy" />
+            <span class="game-ep">${g.ep} · ${g.year} → 2026</span>
+            ${g.video ? `<span class="game-play-dot" aria-hidden="true">▶</span>` : ""}
+          </div>
+          <div class="game-body">
+            <h3 class="game-title">${g.title}</h3>
+            <p class="game-desc">${g.desc}</p>
+            <div class="game-actions">
+              ${g.video ? `<button type="button" class="game-btn" data-game-video="${g.id}">看视频</button>` : `<span class="game-btn is-muted">视频制作中</span>`}
+              <a class="game-btn primary" href="${g.play}" target="_blank" rel="noopener noreferrer">试玩 ↗</a>
+            </div>
+          </div>
+        </article>`)
+      .join("");
+  }
+
   /* ============================================================
      7. 微信二维码联系卡片（不放邮箱）
      ============================================================ */
@@ -498,6 +521,22 @@
         </video>
       </div>
       <p style="margin:0;font-size:0.9rem;color:var(--text-2);line-height:1.7;">${v.note}</p>
+    `);
+  }
+
+  function openGameVideo(gameId) {
+    const g = (cfg.retroGames || []).find((x) => x.id === gameId);
+    if (!g || !g.video) return;
+    openLightbox(`
+      <div class="lb-kicker">小时候的游戏重做 · ${g.ep} · ${g.year} → 2026</div>
+      <h3 class="lb-title">${g.title}</h3>
+      <div class="lb-media-box portrait">
+        <video controls autoplay playsinline poster="${g.cover}" src="${g.video}"></video>
+      </div>
+      <div class="lb-game-foot">
+        <span>${g.desc}</span>
+        <a class="game-btn primary" href="${g.play}" target="_blank" rel="noopener noreferrer">在手机上试玩 ↗</a>
+      </div>
     `);
   }
 
@@ -690,6 +729,8 @@
 
     const reel = e.target.closest("[data-open-reel]");
     if (reel) return openReelLightbox(reel.dataset.openReel);
+    const gv = e.target.closest("[data-game-video]");
+    if (gv) return openGameVideo(gv.dataset.gameVideo);
 
     const dr = e.target.closest("[data-drawer]");
     if (dr) {

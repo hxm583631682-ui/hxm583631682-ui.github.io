@@ -161,6 +161,17 @@ window.SITE_CONFIG = {
     }
   ],
 
+  // 小时候的游戏重做：2D → 3D（竖屏视频 + 服务器上的可玩网页游戏）
+  gamesHome: "https://me.tiantianzaoba.cn/play/",
+  retroGames: [
+    { id: "tank", ep: "EP 01", year: "1985", title: "3D 坦克大战", desc: "守老鹰，炸红砖墙", cover: "assets/games/cover-tank.webp", video: "assets/games/game-tank.mp4", play: "https://me.tiantianzaoba.cn/play/games/tank.html" },
+    { id: "gold-miner", ep: "EP 02", year: "2003", title: "3D 黄金矿工", desc: "立体竖井抓金炸石", cover: "assets/games/cover-gold-miner.webp", video: "", play: "https://me.tiantianzaoba.cn/play/games/gold-miner.html" },
+    { id: "pinball", ep: "EP 03", year: "1995", title: "3D 三维弹球", desc: "太空军校生多球狂潮", cover: "assets/games/cover-pinball.webp", video: "assets/games/game-pinball.mp4", play: "https://me.tiantianzaoba.cn/play/games/pinball.html" },
+    { id: "zuma", ep: "EP 04", year: "2003", title: "3D 祖玛", desc: "烈焰神庙连消翻盘", cover: "assets/games/cover-zuma.webp", video: "assets/games/game-zuma.mp4", play: "https://me.tiantianzaoba.cn/play/games/zuma.html" },
+    { id: "snake", ep: "EP 05", year: "1997", title: "3D 诺基亚贪吃蛇", desc: "霓虹天台贴尾漂移", cover: "assets/games/cover-snake.webp", video: "assets/games/game-snake.mp4", play: "https://me.tiantianzaoba.cn/play/games/snake.html" },
+    { id: "contra", ep: "EP 06", year: "1987", title: "3D 魂斗罗", desc: "30 命双打，炸桥打红墙", cover: "assets/games/cover-contra.webp", video: "assets/games/game-contra.mp4", play: "https://me.tiantianzaoba.cn/play/games/contra.html" }
+  ],
+
   // 胶片画廊无缝滚动画卷（成语故事 48+ 期 × 手绘视觉分镜 15+ 期）
   reelWorks: [
     {

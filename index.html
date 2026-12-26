@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://gstatic.loli.net" crossorigin />
   <link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
   <!-- 顶部极细滚动进度条 -->
@@ -50,6 +50,7 @@
         <span class="nav-pill-bg" id="navPillBg" aria-hidden="true"></span>
         <a href="#intro" class="nav-link" data-sec="intro">关于我</a>
         <a href="#video" class="nav-link" data-sec="video">科普创作</a>
+        <a href="#games" class="nav-link" data-sec="games">游戏重做</a>
         <a href="#about" class="nav-link" data-sec="about">课程与工具</a>
         <a href="#ppt" class="nav-link" data-sec="ppt">PPT 定制</a>
       </nav>
@@ -68,9 +69,10 @@
     <div class="mobile-nav" id="mobileNav" hidden>
       <a href="#intro">00 · 关于我</a>
       <a href="#video">01 · 科普创作</a>
-      <a href="#about">02 · 课程与工具</a>
-      <a href="#ppt">03 · PPT 定制</a>
-      <a href="#contact">04 · 微信联系</a>
+      <a href="#games">02 · 游戏重做</a>
+      <a href="#about">03 · 课程与工具</a>
+      <a href="#ppt">04 · PPT 定制</a>
+      <a href="#contact">05 · 微信联系</a>
     </div>
   </header>
 
@@ -124,8 +126,8 @@
       </div>
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <span>电磁脱扣</span><span>压电陶瓷</span><span>杠杆原理</span><span>液压回路</span><span>SolidWorks 三维</span><span>电工实训</span><span>成语故事</span><span>定制 PPT</span>
-          <span>电磁脱扣</span><span>压电陶瓷</span><span>杠杆原理</span><span>液压回路</span><span>SolidWorks 三维</span><span>电工实训</span><span>成语故事</span><span>定制 PPT</span>
+          <span>电磁脱扣</span><span>压电陶瓷</span><span>杠杆原理</span><span>液压回路</span><span>SolidWorks 三维</span><span>电工实训</span><span>成语故事</span><span>2D → 3D 重做</span><span>定制 PPT</span>
+          <span>电磁脱扣</span><span>压电陶瓷</span><span>杠杆原理</span><span>液压回路</span><span>SolidWorks 三维</span><span>电工实训</span><span>成语故事</span><span>2D → 3D 重做</span><span>定制 PPT</span>
         </div>
       </div>
     </section>
@@ -204,12 +206,27 @@
       </div>
     </section>
 
-    <!-- 板块 03：极简 3 入口卡（详情收进侧滑抽屉） -->
-    <section class="section" id="about">
+    <!-- 板块 02：小时候的游戏重做（2D → 3D 竖屏视频 + 手机可玩网页游戏） -->
+    <section class="section games-section" id="games">
       <div class="container">
         <div class="sec-head reveal">
           <div>
-            <span class="sec-kicker">02 / Teaching &amp; Craft</span>
+            <span class="sec-kicker">02 / Retro Remake</span>
+            <h2 class="sec-title">小时候的游戏重做<span class="sec-sub">2D → 3D</span></h2>
+          </div>
+          <a class="btn-ghost games-all" href="https://me.tiantianzaoba.cn/play/" target="_blank" rel="noopener noreferrer">进入游戏合集 ↗</a>
+        </div>
+        <p class="games-lead reveal">把小时候玩过的像素游戏，一集一集重做成 3D：每集一条竖屏视频，外加一个在手机上点开就能玩的网页版。</p>
+        <div class="game-rail" id="gameRail"></div>
+      </div>
+    </section>
+
+    <!-- 板块 03：极简 3 入口卡（详情收进侧滑抽屉） -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="sec-kicker">03 / Teaching &amp; Craft</span>
             <h2 class="sec-title">课程、工具与写作沉淀</h2>
           </div>
           <p class="sec-hint"><span class="hint-hover">点击任意卡片，从右侧抽屉展开详细内容与在线体验</span><span class="hint-touch">左右滑动浏览 · 点击卡片展开详细内容与在线体验</span></p>
@@ -244,11 +261,11 @@
     </section>
 
     <!-- 板块 03：定制 PPT（4 套精选 + 做法展示） -->
-    <section class="section section-alt" id="ppt">
+    <section class="section" id="ppt">
       <div class="container">
         <div class="sec-head reveal">
           <div>
-            <span class="sec-kicker">03 / Custom Slides</span>
+            <span class="sec-kicker">04 / Custom Slides</span>
             <h2 class="sec-title">定制 PPT · 精选 4 套</h2>
           </div>
           <p class="sec-hint"><span class="hint-hover">悬停自动转场预览内页 · 点击全屏滑切翻看</span><span class="hint-touch">左右滑动浏览 · 点击卡片全屏翻看内页</span>（客户信息均已脱敏）</p>
@@ -303,7 +320,7 @@
     <section class="section contact-section" id="contact">
       <div class="container contact-layout">
         <div class="contact-left reveal">
-          <span class="sec-kicker">04 / Contact</span>
+          <span class="sec-kicker">05 / Contact</span>
           <h2 class="contact-title">
             <span>欢迎聊聊</span>
             <span class="lilac">你的想法。</span>
@@ -391,7 +408,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data.js?v=9"></script>
-  <script src="app.js?v=8"></script>
+  <script src="data.js?v=10"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>
